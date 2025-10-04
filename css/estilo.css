@@ -1,0 +1,314 @@
+
+/*banner*/
+.container{
+  max-width: 1440px;
+  height: auto;
+  display: flex;
+  margin: 50px auto;
+  gap: 130px;
+  align-items: center;
+  padding: 0 20px;
+ 
+  
+}
+
+.container1{
+  max-width: 1440px;
+  height: auto;
+  display: flex;
+  margin: 50px auto;
+  gap: 130px;
+  align-items: center;
+  padding: 0 20px;
+  
+}
+
+
+.dados{
+ display: flex;
+flex-direction: column;
+
+}
+
+#banner{
+  width: 100%;
+  height: auto;
+ background-color: rgb(127, 146, 146);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   border: 2px solid black;
+}
+
+.foto1{
+  width: 350px;
+  height: 470px;
+  object-fit: cover;   
+    border-radius: 25px;
+      
+}
+.foto1 img{
+  overflow-clip-margin: content-box;
+  overflow: clip;
+}
+
+.botao{
+  text-decoration: none;
+  background-color: rgb(18, 70, 129);
+  color: #F5F3F0;
+  padding: 14px 36px;
+  display: inline-block;
+  letter-spacing: 1px;
+  width: fit-content;
+  border: 2px solid black;
+}
+
+.fonte1{
+  font-size: 126px;
+  line-height: 0.8;
+  margin: 0 0 25px;
+  color: antiquewhite;
+}
+
+.sub{
+  font-size: 24px;
+  color: black;
+  letter-spacing: 1px;
+  margin: 0 0 15px;
+  
+}
+
+@media screen and (max-width:1000px) {
+  .container{
+      max-width: 100%;
+      flex-direction: column;
+      padding: 0 16px;
+      align-items: center;
+      gap: 30px;
+      height: auto;
+  }
+
+  #banner{
+      width: 100%;
+      text-align: center;
+      align-items: baseline;
+  }
+
+  .foto1{
+      display: block;
+      margin: 0 auto;
+    
+  }
+
+  .fonte1{
+      text-align: center;
+      font-size: 60px;
+  }
+
+  .botao{
+      padding: 20px 60px;
+      width: 60%;
+  }
+}
+/* CORPO MAIN */
+.main{ 
+  width: 100%; 
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+ 
+ }
+.aside{
+  width: 365px;
+   height:auto; 
+  
+  
+  }
+.about{ 
+  width: 635px;
+   height: auto;
+  
+  }
+
+  .conteiner1{
+   max-width: 1440px;
+    height: auto;
+   display: flex;
+   margin: 50px auto;
+    gap: 130px;
+ 
+
+  }
+li{ list-style: none;}
+
+.a1{
+    color: #0f6269;
+}
+
+@media screen and (max-width: 1000px) {
+/*CORPO MAIN*/
+.about{
+    width: 100%;
+   
+ flex-wrap: wrap;
+  flex-direction: column;
+  margin: auto;
+}
+.aside{
+    width: 100%;
+  flex-direction: column;
+  margin: auto;
+
+}
+}
+
+
+/*footer*/
+
+@font-face {
+    font-family: "fontex";
+    src: url(../fontes/PlayfairDisplay-Black.ttf);
+}
+#footer{
+   width: 100% ;
+    height: 400px;
+    background-color:rgb(110, 114, 122);
+margin: 0 auto;
+text-align: center;
+align-content: center;
+display: flex;
+}
+.fest{
+    width:1440px ;
+    height: 400PX;
+  margin: 0 auto;
+display: flex;
+margin-top: 10px;
+    }
+    .tega{
+   width: 1440%;
+   height: 400px;  
+   justify-content: center; 
+   font-size: 30px;
+   margin: 0 auto;
+   display: block; 
+    }
+.fest h2{
+    font-size: 60px;
+}
+.fest{  
+    color: rgba(6, 153, 166, 1);
+}
+.social{color: rgb(6, 36, 29);
+    text-decoration: none;
+    font-family: "fontex";
+    display: flex;
+    justify-content: space-evenly;
+}
+.social1{
+  color: rgb(6, 36, 29);
+    text-decoration: none;
+    font-family: "fontex";
+    display: flex;
+    justify-content: space-evenly
+}
+.fest{
+    color: black;
+}
+.top{
+    display: flex;
+  justify-content: space-evenly;
+  max-width: 300px;
+    width:1440px;
+    margin: 0 auto;
+}
+@media screen and (max-width:1024px) {
+#footer{
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    padding-bottom: 80px;
+}
+.tega{
+    width: 100%;
+    height: auto;
+}
+.top{
+    width: 100%;
+    height: auto;
+}
+.fest{
+    width: 100%;
+    height: auto;
+}
+.social{
+  width: 100%;
+  height: auto;
+}
+.social1{
+  font-size: 23px;
+  width: 100%;
+  height: auto;
+}
+
+}
+@font-face {
+  font-family:"fonti" ;
+  src: url(../fonte/Rosemartin.otf);
+}
+h3{
+  font-family: "fonti";
+}
+h2{
+  font-family: "fonti";
+}
+.footer-neon {
+ 
+  text-align: center;
+  padding: 40px 0;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-neon .assinatura {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #0ff;
+  text-shadow:
+    0 0 5px #0ff,
+    0 0 10px #0ff,
+    0 0 20px #0ff,
+    0 0 40px #00ffffaa;
+  animation: neonBlink 2s infinite alternate;
+  margin: 0;
+  font-family: "assina";
+}
+
+.footer-neon .sub {
+  font-size: 0.95rem;
+  margin-top: 10px;
+  color: #bbb;
+  letter-spacing: 0.5px;
+}
+
+@keyframes neonBlink {
+  0%, 100% {
+    opacity: 1;
+    text-shadow:
+      0 0 5px #0ff,
+      0 0 10px #0ff,
+      0 0 20px #0ff,
+      0 0 40px #00ffffaa;
+  }
+  50% {
+    opacity: 0.6;
+    text-shadow:
+      0 0 3px #00ffff66,
+      0 0 10px #00ffff55,
+      0 0 15px #00ffff44;
+  }
+}
+@font-face {
+  font-family: "assina";
+  src: url(../fonte/BergstenaSwashed_PERSONAL_USE_ONLY.otf);
+} 
